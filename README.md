@@ -1,2 +1,2 @@
 # main
-Landing page for girt27.github.io.
+Landing page for glec27.github.io.
