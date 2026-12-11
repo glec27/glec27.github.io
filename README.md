@@ -1,6 +1,6 @@
 # main
 
-Landing page for girt26.github.io. A quiet editorial index of the things I host.
+Landing page for girt27.github.io. A quiet editorial index of the things I host.
 
 ## Editing the index
 
@@ -8,7 +8,7 @@ Open `index.html` and edit the `<ol class="link-list">` directly. Each row is on
 
 ```html
 <li class="link-item">
-  <a class="link-row" href="https://girt26.github.io/zeuscraft">
+  <a class="link-row" href="https://girt27.github.io/zeuscraft">
     <span class="row-number" aria-hidden="true">02</span>
     <span class="row-body">
       <span class="row-title-wrap">
@@ -18,7 +18,7 @@ Open `index.html` and edit the `<ol class="link-list">` directly. Each row is on
       </span>
       <span class="row-note">Minecraft 26.2</span>
     </span>
-    <span class="row-url" aria-hidden="true">girt26.github.io/zeuscraft</span>
+    <span class="row-url" aria-hidden="true">girt27.github.io/zeuscraft</span>
     <span class="row-arrow" aria-hidden="true">↗</span>
   </a>
 </li>
